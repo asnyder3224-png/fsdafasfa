@@ -1,0 +1,8 @@
+{
+  "name": "huddle",
+  "version": "1.0.0",
+  "description": "Self-hosted chat app with accounts. No dependencies.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
